@@ -9,3 +9,7 @@ test("total adds tax", () => {
 test("total of nothing is zero", () => {
   assert.equal(total([]), 0);
 });
+
+test("total of a single item adds tax", () => {
+  assert.equal(Math.round(total([50])), 59);
+});
