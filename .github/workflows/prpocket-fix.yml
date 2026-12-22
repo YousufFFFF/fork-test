@@ -76,7 +76,7 @@ jobs:
       # Claude can read and edit while this runs. Both scripts wait for it.
       - name: Install dependencies in the background
         run: |
-          nohup bash -c '(sleep 20; npm install --no-package-lock) > /tmp/prpocket-install.log 2>&1; echo $? > /tmp/prpocket-install.done' > /dev/null 2>&1 &
+          nohup bash -c '(npm install --no-package-lock) > /tmp/prpocket-install.log 2>&1; echo $? > /tmp/prpocket-install.done' > /dev/null 2>&1 &
           cat > /tmp/prpocket-wait.sh <<'SH'
           while [ ! -f /tmp/prpocket-install.done ]; do sleep 1; done
           if [ "$(cat /tmp/prpocket-install.done)" != 0 ]; then
