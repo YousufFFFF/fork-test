@@ -9,3 +9,7 @@ test("total adds tax", () => {
 test("total of nothing is zero", () => {
   assert.equal(total([]), 0);
 });
+
+test("total is rounded to two decimals", () => {
+  assert.equal(total([0.99]), 1.11);
+});
