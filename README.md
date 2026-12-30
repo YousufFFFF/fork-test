@@ -8,7 +8,7 @@ Not a real library. Please don't depend on it.
 ```js
 import { total } from "./price.js";
 
-total([100, 100]); // 224
+total([100, 100]); // about 224, tax included
 ```
 
 ## Tests
