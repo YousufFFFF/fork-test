@@ -10,3 +10,7 @@ import { total } from "./price.js";
 
 total([100, 100]); // 224
 ```
+
+## Tests
+
+Run `npm test`. There is nothing to install.
